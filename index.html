@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>辽韵雅筑 酒店品牌策划案 - 在线预览</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      height: 100%;
+      width: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    .page {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    header {
+      padding: 12px 16px;
+      background: rgba(15,23,42,0.9);
+      border-bottom: 1px solid rgba(148,163,184,0.3);
+      backdrop-filter: blur(10px);
+    }
+    header h1 {
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+    header p {
+      font-size: 12px;
+      color: #9ca3af;
+    }
+    .pdf-wrapper {
+      flex: 1;
+      padding: 8px;
+    }
+    .pdf-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 12px;
+      background: #020617;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .fallback {
+      padding: 24px;
+      text-align: center;
+      font-size: 14px;
+      color: #e5e7eb;
+    }
+    .fallback a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>辽韵雅筑 · 酒店品牌策划案</h1>
+      <p>如未自动加载，请稍等片刻，或使用下方下载链接查看 PDF。</p>
+    </header>
+
+    <div class="pdf-wrapper">
+      <!-- 关键：这里的 src 要和你的 PDF 文件名一致 -->
+      <object
+        data="userpdf.pdf"
+        type="application/pdf"
+        class="pdf-frame"
+      >
+        <div class="fallback">
+          <p>正在加载 PDF,如浏览器不支持内嵌预览,你可以:</p>
+          <p><a href="liayun-brand.pdf" target="_blank">点击这里下载 / 打开 PDF 文件</a></p>
+        </div>
+      </object>
+    </div>
+  </div>
+</body>
+</html>
